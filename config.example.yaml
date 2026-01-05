@@ -1,0 +1,16 @@
+record:
+  sample_rate: 16000
+  mac_input_name: "BlackHole 2ch"
+  out_dir: "records"
+  save_wav: false
+  save_opus: true
+  opus_bitrate: "16k"
+
+asr:
+  whisper_model: "large-v3"
+  language: "ja"
+  out_dir: "transcripts"
+  output_formats: ["txt", "srt"]
+  initial_prompt: "これは日本語の会議音声です。句読点を補ってください。"
+  beam_size: 5
+  temperature: 0.2

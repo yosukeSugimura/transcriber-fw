@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=65.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "transcriber"
+version = "0.1.0"
+description = "Mac向け録音・文字起こしCLIツール"
+requires-python = ">=3.12"
+dependencies = [
+    "pyaudio>=0.2.14",
+    "numpy>=1.26.0",
+    "pyyaml>=6.0",
+    "faster-whisper>=1.0.0",
+    "click>=8.1.0",
+]
+
+[project.scripts]
+transcriber = "transcriber.cli:cli"
+
+[tool.setuptools.packages.find]
+where = ["src"]
